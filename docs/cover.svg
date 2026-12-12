@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 370" width="1440" height="370" role="img" aria-labelledby="title desc">
+  <title id="title">Researcher Profile</title>
+  <desc id="desc">An open book fans out into branching research paths and a bright new question.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0.6" x2="1" y2="0.1">
+      <stop stop-color="#0d1c2b"/><stop offset="1" stop-color="#122c3b"/>
+    </linearGradient>
+    <linearGradient id="ink"><stop stop-color="#69ded0"/><stop offset="1" stop-color="#b4eee2"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1.1" fill="#8aa7b8" opacity=".22"/>
+    </pattern>
+    <g id="leaf" fill="none" stroke-width="1.8">
+      <path d="M0 0 C-43 -18 -131 -39 -239 -31 L-241 -182 C-138 -195 -37 -142 0 -30Z"/>
+      <path d="M0 0 C-50 -24 -137 -48 -237 -45 L-231 -198 C-129 -205 -30 -141 0 -30Z"/>
+      <path d="M0 0 C-63 -31 -144 -58 -233 -58 L-220 -213 C-109 -208 -24 -138 0 -30Z"/>
+      <path d="M0 0 C-73 -41 -149 -68 -229 -72 L-205 -226 C-99 -209 -19 -126 0 -30Z"/>
+      <path d="M0 0 C-80 -52 -157 -79 -222 -85 L-186 -238 C-85 -210 -14 -120 0 -30Z"/>
+      <path d="M0 0 C-81 -61 -146 -87 -215 -98 L-166 -247 C-69 -208 -9 -112 0 -30Z"/>
+      <path d="M0 0 C-78 -66 -139 -99 -206 -111 L-143 -253 C-61 -207 -5 -103 0 -30Z"/>
+      <path d="M0 0 C-72 -68 -133 -107 -195 -124 L-121 -258 C-44 -202 -2 -96 0 -30Z"/>
+    </g>
+    <g id="point">
+      <circle r="9" fill="#102432" stroke="currentColor" stroke-width="2.6"/>
+      <circle r="3.4" fill="currentColor"/>
+    </g>
+  </defs>
+  <rect width="1440" height="370" rx="20" fill="url(#paper)"/>
+  <path d="M620 0H1420Q1440 0 1440 20V350Q1440 370 1420 370H620Z" fill="url(#dots)"/>
+  <g transform="translate(76 0)" font-family="Inter, Helvetica Neue, Arial, sans-serif">
+    <text x="0" y="172" font-size="98" font-weight="700" fill="#f4f6f3" letter-spacing="-5">Researcher</text>
+    <text x="-2" y="280" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="122" fill="url(#ink)" letter-spacing="-4">Profile</text>
+  </g>
+  <g transform="translate(1025 314) rotate(-7)">
+    <use xlink:href="#leaf" stroke="#78dfce" opacity=".73"/>
+    <use xlink:href="#leaf" transform="scale(-1 1)" stroke="#a5b5ff" opacity=".8"/>
+  </g>
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <path d="M653 273 Q778 263 879 184 T1053 114 Q1136 114 1192 151 Q1269 209 1351 118" stroke="#f3bd69"/>
+    <path d="M731 74 Q793 92 879 184 T1043 234 Q1102 214 1192 151" stroke="#75e0cd"/>
+    <path d="M1043 234 Q1185 187 1321 254" stroke="#a5b5ff" stroke-dasharray="4 10"/>
+    <path d="M1053 114 Q1130 121 1168 53" stroke="#f3bd69" stroke-width="2" stroke-dasharray="3 9"/>
+  </g>
+  <g color="#f3bd69">
+    <use xlink:href="#point" x="653" y="273"/><use xlink:href="#point" x="879" y="184"/>
+    <use xlink:href="#point" x="1053" y="114"/><use xlink:href="#point" x="1192" y="151"/>
+  </g>
+  <g color="#75e0cd"><use xlink:href="#point" x="731" y="74"/><use xlink:href="#point" x="1043" y="234"/></g>
+  <use xlink:href="#point" x="1321" y="254" color="#a5b5ff"/>
+  <circle cx="1168" cy="53" r="5" fill="#f3bd69"/>
+  <path d="M1351 78Q1354 114 1387 118Q1354 121 1351 158Q1347 121 1315 118Q1347 114 1351 78Z" fill="#ffcc7d"/>
+</svg>

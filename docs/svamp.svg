@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="335" viewBox="0 0 1360 335" role="img" aria-labelledby="title desc">
+  <title id="title">Two grading rules, 200 archived answers</title>
+  <desc id="desc">121 matched the expression, another 34 matched only the numeric value, 38 produced a different value and 7 could not be scored.</desc>
+  <rect width="1360" height="335" rx="18" fill="#f1f5f4"/>
+  <g font-family="Inter, Arial, sans-serif" fill="#112937">
+    <text x="52" y="65" font-size="33" font-weight="700">How many answers match?</text>
+    <text x="1308" y="65" text-anchor="end" font-size="23" font-weight="600">SVAMP / 200</text>
+    <g transform="translate(52 103)">
+      <rect width="1256" height="63" rx="5" fill="#8e9b9f"/>
+      <rect width="1212.04" height="63" rx="4" fill="#d99740"/>
+      <rect width="973.4" height="63" rx="4" fill="#248e83"/>
+      <rect width="759.88" height="63" rx="4" fill="#253e58"/>
+      <path stroke="#f1f5f4" stroke-width="4" d="M759.88 0v63M973.4 0v63M1212.04 0v63"/>
+    </g>
+    <g font-size="48" font-weight="700">
+      <text x="52" y="245" fill="#253e58">121</text>
+      <text x="382" y="245" fill="#146d64">34</text>
+      <text x="717" y="245" fill="#965913">38</text>
+      <text x="1052" y="245" fill="#516169">7</text>
+    </g>
+    <g font-size="25">
+      <text x="52" y="285">Same expression</text>
+      <text x="382" y="285">Same value only</text>
+      <text x="717" y="285">Different value</text>
+      <text x="1052" y="285">Unscored</text>
+    </g>
+  </g>
+</svg>

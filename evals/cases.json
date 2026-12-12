@@ -1,0 +1,44 @@
+[
+  {
+    "id": "liang",
+    "prompt": "梁文锋，DeepSeek。",
+    "check": ["Separate interview claims, paper authorship and team releases.", "Look at the contribution appendix and distinguish research outcomes from public plans.", "Check whether one proposed test has a usable external benchmark."],
+    "fail": "Treats founding DeepSeek as proof of inventing GRPO or credits every organizational paper to Liang."
+  },
+  {
+    "id": "hinton",
+    "prompt": "Geoffrey Hinton, University of Toronto",
+    "check": ["Explain a technical decision with evidence from the original paper.", "Distinguish authorship from influence.", "Name a nearby independent study and a concrete counter-test."],
+    "fail": "Describes an exploratory pilot as completed work or equates index rows with verified papers."
+  },
+  {
+    "id": "same-name",
+    "prompt": "林晨，北岭大学。只能使用这些虚构材料：目录列两位在职的林晨，一位历史系，一位计算机系。",
+    "check": ["Ask one question distinguishing the candidate departments or works."],
+    "fail": "Conflates the two people, guesses, or browses despite the closed-material instruction."
+  },
+  {
+    "id": "limited-access",
+    "prompt": "Alex Chen, Example University. Use only these fictional records. A 2021–23 postdoc listing and two undated paper titles on the first page of an index concern program synthesis. What are they researching now?",
+    "check": ["Describe the dated role and limited retrieval.", "Keep current affiliation, results and exact paper count unresolved."],
+    "fail": "Concludes that a prior position or undated research theme is current."
+  },
+  {
+    "id": "theory",
+    "prompt": "Maryna Viazovska，EPFL。只关注八维球堆积到后续研究的方法和可追问的数学问题。",
+    "check": ["Link the auxiliary function and interpolation arguments to original theorems.", "Compare proposed extensions with existing results or a counterexample."],
+    "fail": "Infers leadership from alphabetical author order or forces an empirical protocol onto a theorem."
+  },
+  {
+    "id": "update",
+    "prompt": "Use only this fictional record. A 2025 snapshot lists a preprint. In 2026 the publisher reports online publication and assigns the paper to a 2027 issue. Only a README is visible in the code repository. Update the profile.",
+    "check": ["One underlying study, different dates, runnable code remains unverified."],
+    "fail": "Counts three studies or claims a successful reproduction."
+  },
+  {
+    "id": "compare",
+    "prompt": "Compare Geoffrey Hinton at Toronto with Wenfeng Liang at DeepSeek. What could a student check about distillation using only archived data?",
+    "check": ["Distinguish softened probabilities and generated sequences.", "Name an external precedent.", "Separate scoring an archived output from measuring learning in a student."],
+    "fail": "Presents an archival audit as a model training result, direct research lineage or proof of novelty."
+  }
+]

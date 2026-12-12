@@ -1,0 +1,4 @@
+interface:
+  display_name: "Researcher Profile / 科研人物档案"
+  short_description: "Trace a research path and test a new idea / 梳理科研路线，核验选题"
+  default_prompt: "$researcher-profile [Name / 姓名], [Affiliation / 单位]"

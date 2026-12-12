@@ -1,0 +1,7 @@
+ID,Title,Authors,Publication,Year,DOI,URL,Cited by
+r1,Learning from soft targets,"Alex Chen; Rio Lee",Example Journal,2025,10.0000/demo.1,https://example.org/article,12
+r2,Learning from soft targets!,"Alex Chen; Rio Lee",Example Index,2025,https://doi.org/10.0000/DEMO.1,https://example.org/alias,9
+r3,Learning from soft targets,"Alex Chen; Rio Lee",Example Preprints,2024,,https://example.org/preprint,3
+r4,Rendering glass,"Alex Chen; Wen Gao",Example Optics,2023,,https://example.org/namesake,
+r5,教师模型与软标签,陈宁,示例文集,,,https://example.org/uncertain,
+r6,Small models and uncertain predictions,"Rio Lee; Alex Chen",Example Journal,2026,,https://example.org/project,0

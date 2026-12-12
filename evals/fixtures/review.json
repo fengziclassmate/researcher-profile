@@ -1,0 +1,64 @@
+{
+  "label": "Alex Chen, Example University",
+  "source_id": null,
+  "decisions": [
+    {
+      "id": "r4",
+      "title": "Rendering glass",
+      "fingerprint": "ad53c6a19bf8dda70713101df442e80d4a55e8ec3bd0195f2a59d62668e87fd6",
+      "status": "exclude",
+      "source": "https://example.org/namesake",
+      "note": "Fictional namesake identified by a different profile and author statement."
+    },
+    {
+      "id": "r3",
+      "title": "Learning from soft targets",
+      "fingerprint": "9afe52679e6aeff44116d4148d57122be68ef50dcab528d97cd4678cb3d8108a",
+      "status": "version",
+      "source": "https://example.org/preprint",
+      "note": "Earlier fictional preprint of r1.",
+      "canonical_id": "r1"
+    },
+    {
+      "id": "r1",
+      "title": "Learning from soft targets",
+      "fingerprint": "9428ef61bac2aee18ae266b902adab94fa0f5e5b57d2ce94c5a9687e0098abff",
+      "status": "include",
+      "source": "https://example.org/article",
+      "note": "Fictional byline and correspondence note.",
+      "roles": [
+        "first",
+        "corresponding"
+      ],
+      "topics": [
+        "Distillation",
+        "Measurement"
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "Learning from soft targets!",
+      "fingerprint": "55628f8802649aa1c8044cd9cca10c550236c86545d96fbfcd7eedf47746ff8f",
+      "status": "duplicate",
+      "source": "https://example.org/alias",
+      "note": "Same fictional article in a second index.",
+      "canonical_id": "r1"
+    },
+    {
+      "id": "r6",
+      "title": "Small models and uncertain predictions",
+      "fingerprint": "04afb1dc066ec58a5cb28fee6bb338d6cf23e87ba079e41c01bae9216885ac53",
+      "status": "unreviewed",
+      "source": "",
+      "note": ""
+    },
+    {
+      "id": "r5",
+      "title": "教师模型与软标签",
+      "fingerprint": "d8c06d8483cb3165b83caa1e7ae90c76c2c40868154762fdc951f63db701aa80",
+      "status": "unresolved",
+      "source": "",
+      "note": "Insufficient attribution in the exercise."
+    }
+  ]
+}

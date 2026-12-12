@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+work/
+*.html
+*.htm
+*.pdf
+*.zip
+/catalog.json
+/catalog.md
+/review-template.json
+/review.json
+*.local.json
